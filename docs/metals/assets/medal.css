@@ -1,0 +1,22 @@
+/* 拾山獎牌共用樣式：框、銘牌、背景的顏色與質感都在這裡。
+   未來換圖片素材：把 .frame-ring/.ribbon 等背景改為 url(frame.png) 即可，200 座自動更新。 */
+
+@keyframes drift{from{transform:translateX(-40%)}to{transform:translateX(160%)}}
+@keyframes wave1{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes wave2{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.cloud{position:absolute;border-radius:999px;background:radial-gradient(ellipse at center,rgba(255,255,255,.95),rgba(255,255,255,0) 70%);filter:blur(8px);pointer-events:none}
+
+body{margin:0;background:radial-gradient(circle at 50% 32%,#174a9e,#0a2a66 55%,#051a42 100%);color:#fff;font-family:Inter,'Noto Sans TC',sans-serif;text-align:center;padding:28px 16px;box-sizing:border-box;min-height:100vh}
+.bg-contour{position:fixed;inset:0;width:100%;height:100%;opacity:.16;pointer-events:none}
+.brand{position:relative;letter-spacing:.4em;font-size:20px;font-weight:700;color:#f5d76e}
+.medal{position:relative;width:min(88vw,460px);aspect-ratio:1;margin:22px auto 0}
+.frame-ring{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.95),rgba(255,255,255,0) 42%),conic-gradient(from 215deg,#5e4512,#caa53d 12%,#fff0b3 22%,#8a6a1f 34%,#e9c766 46%,#6b4e1e 58%,#f5d76e 70%,#7a5c17 82%,#d4af37 92%,#5e4512);box-shadow:0 22px 55px rgba(0,0,0,.6),inset 0 3px 7px rgba(255,255,255,.9),inset 0 -6px 14px rgba(60,40,0,.75),inset 4px 0 10px rgba(255,240,180,.45),inset -4px 0 10px rgba(60,40,0,.5)}
+.frame-blue{position:absolute;inset:4.5%;border-radius:50%;background:radial-gradient(circle at 35% 28%,#1d4f9e,#0b2a5e 65%,#061a3d);box-shadow:inset 0 2px 6px rgba(255,255,255,.5),inset 0 -4px 10px rgba(0,0,0,.65),0 1px 3px rgba(255,240,180,.8)}
+.sky{position:absolute;inset:8%;border-radius:50%;overflow:hidden;box-shadow:inset 0 0 0 3px #d4af37;background:radial-gradient(ellipse 65% 20% at 28% 20%,rgba(255,255,255,.85),rgba(255,255,255,0) 70%),radial-gradient(ellipse 55% 16% at 74% 14%,rgba(255,244,220,.8),rgba(255,255,255,0) 70%),linear-gradient(180deg,#5b93d6 0%,#93bde6 34%,#c9dff2 55%,#e9f1e6 78%,#f7faf0 100%)}
+#gl{width:100%;height:100%;touch-action:none;cursor:grab}
+.diamond{position:absolute;top:-2.5%;left:50%;transform:translateX(-50%) rotate(45deg);width:26px;height:26px;background:linear-gradient(135deg,#fff3c4,#d4af37 55%,#8a6a1f);box-shadow:0 3px 8px rgba(0,0,0,.4);z-index:5}
+.frame-deco{position:absolute;inset:-1.5%;width:103%;height:103%;pointer-events:none;z-index:4;filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+.ribbon-wrap{position:relative;z-index:5;width:min(94vw,540px);margin:-64px auto 0}
+.ribbon-img{width:100%;display:block;filter:drop-shadow(0 12px 22px rgba(0,0,0,.55))}
+.ribbon-text{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding-bottom:26px;font-size:clamp(24px,6vw,36px);font-weight:700;letter-spacing:.1em;color:#ffe9a8;text-shadow:0 2px 3px rgba(0,0,0,.75),0 0 14px rgba(245,215,110,.4)}
+.caption{font-size:13px;color:#bcd;margin-top:16px}
